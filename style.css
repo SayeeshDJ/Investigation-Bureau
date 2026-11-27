@@ -1,0 +1,109 @@
+body {
+    background-color: #0d0d0d;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+
+h1 {
+    color: #00d9ff;
+    text-align: center;
+    text-shadow: 0 0 10px #00d9ff;
+}
+
+hr {
+    border: 1px solid #00d9ff;
+}
+
+fieldset {
+    border: 2px solid #00d9ff !important;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #171717;
+    box-shadow: 0 0 10px rgba(0, 217, 255, 0.25);
+}
+
+
+legend {
+    color: #00d9ff;
+    font-weight: bold;
+}
+
+
+label {
+    color: white;
+    font-weight: bold;
+}
+
+
+input, select, textarea {
+    background-color: #262626;
+    color: white;
+    border: 1px solid #555;
+    border-radius: 6px;
+    padding: 9px;
+    margin-top: 5px;
+}
+
+
+textarea {
+    width: 400px;
+    height: 120px;
+}
+
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border: 1px solid #00d9ff;
+    box-shadow: 0 0 8px #00d9ff;
+}
+
+
+input[type="submit"],
+input[type="reset"] {
+    background-color: #00bcd4;
+    color: black;
+    font-weight: bold;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: #00e5ff;
+    transform: scale(1.05);
+    box-shadow: 0 0 12px #00d9ff;
+}
+
+
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: #00d9ff;
+}
+
+
+input::placeholder,
+textarea::placeholder {
+    color: #aaaaaa;
+}
+
+
+@media (max-width: 600px) {
+    body {
+        margin: 10px;
+    }
+
+    input, select, textarea {
+        max-width: 100%;
+        box-sizing: border-box;
+    }
+
+    textarea {
+        width: 100%;
+    }
+}
